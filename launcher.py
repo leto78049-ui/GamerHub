@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""GameHub — личный лаунчер для Geometry Dash, Roblox и Minecraft.
+"""GamerHub — личный лаунчер для Geometry Dash, Roblox и Minecraft.
 
-Запуск: python launcher.py  (или GameHub.bat)
+Запуск: python launcher.py  (или GamerHub.bat)
 Зависимостей нет — только стандартная библиотека Python + tkinter.
 """
 
@@ -24,9 +24,9 @@ import tkinter as tk
 import tkinter.font as tkfont
 from tkinter import filedialog, messagebox
 
-APP_NAME = "GameHub"
+APP_NAME = "GamerHub"
 APP_VERSION = "1.0"
-CONFIG_DIR = Path(os.environ.get("APPDATA", str(Path.home()))) / "GameHub"
+CONFIG_DIR = Path(os.environ.get("APPDATA", str(Path.home()))) / "GamerHub"
 CONFIG_FILE = CONFIG_DIR / "config.json"
 CREATE_NO_WINDOW = getattr(subprocess, "CREATE_NO_WINDOW", 0)
 LAUNCH_GRACE = 25.0  # сек: сколько ждём появления процесса после запуска
@@ -132,7 +132,7 @@ class Config:
                     json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8"
                 )
             except Exception as exc:
-                print("GameHub: не удалось сохранить конфиг:", exc, file=sys.stderr)
+                print("GamerHub: не удалось сохранить конфиг:", exc, file=sys.stderr)
 
 
 # ── поиск установленных игр ──────────────────────────────────────────────────
@@ -747,7 +747,7 @@ MONTHS = ["янв", "фев", "мар", "апр", "мая", "июн", "июл", 
 
 
 # ── приложение ───────────────────────────────────────────────────────────────
-class GameHubApp:
+class GamerHubApp:
     def __init__(self, root):
         self.root = root
         self.cfg = Config()
@@ -790,7 +790,7 @@ class GameHubApp:
 
         tk.Label(header, image=self._icon, bg=BG, bd=0).grid(
             row=0, column=0, rowspan=2, sticky="w", padx=(0, S(10)))
-        tk.Label(header, text="GameHub", bg=BG, fg=TEXT,
+        tk.Label(header, text="GamerHub", bg=BG, fg=TEXT,
                  font=("Segoe UI", 20, "bold")).grid(row=0, column=1, sticky="sw")
         tk.Label(header, text="твой личный игровой лаунчер", bg=BG, fg=TEXT_DIM,
                  font=("Segoe UI", 9)).grid(row=1, column=1, sticky="nw")
@@ -1157,7 +1157,7 @@ def main():
     except Exception:
         SCALE = 1.0
 
-    root.title("GameHub — твой игровой лаунчер")
+    root.title("GamerHub — твой игровой лаунчер")
     w, h = S(1120), S(770)
     sw, sh = root.winfo_screenwidth(), root.winfo_screenheight()
     x = max(0, (sw - w) // 2)
@@ -1165,7 +1165,7 @@ def main():
     root.geometry(f"{w}x{h}+{x}+{y}")
     root.minsize(S(960), S(690))
 
-    GameHubApp(root)
+    GamerHubApp(root)
     root.mainloop()
 
 

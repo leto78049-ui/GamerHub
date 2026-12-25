@@ -1,4 +1,4 @@
-# GameHub — личный игровой лаунчер
+# GamerHub — личный игровой лаунчер
 
 Простой лаунчер для **Geometry Dash**, **Roblox** и **Minecraft** на Python + tkinter.
 Без внешних зависимостей и без читов — только запуск игр, поиск установленных копий,
@@ -6,8 +6,8 @@
 
 ## Запуск
 
-- Дважды кликни `GameHub.bat` (окно консоли не появляется).
-- Или ярлык **GameHub** на рабочем столе.
+- Дважды кликни `GamerHub.bat` (окно консоли не появляется).
+- Или ярлык **GamerHub** на рабочем столе.
 - Или из терминала: `python launcher.py`
 
 ## Возможности
@@ -25,12 +25,12 @@
 
 ## Где хранятся данные
 
-`%APPDATA%\GameHub\config.json` — пути к играм и наигранное время.
+`%APPDATA%\GamerHub\config.json` — пути к играм и наигранное время.
 
 ## Файлы
 
 - `launcher.py` — приложение;
-- `GameHub.bat` — запуск без консоли;
-- `gamehub.ico` — иконка лаунчера (используется ярлыком).
+- `GamerHub.bat` — запуск без консоли;
+- `gamerhub.ico` — иконка лаунчера (используется ярлыком).
 
-Ярлык: `%USERPROFILE%\Desktop\GameHub.lnk` → `pythonw.exe "D:\XboxGames\gamehub\launcher.py"`.
+Ярлык: `%USERPROFILE%\Desktop\GamerHub.lnk` → `pythonw.exe "D:\XboxGames\gamerhub\launcher.py"`.
